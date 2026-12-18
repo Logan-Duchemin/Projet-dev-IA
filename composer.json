@@ -1,0 +1,66 @@
+{
+    "name": "markdown-git-publisher/markdown-git-publisher",
+    "description": "Plugin WordPress qui publie des articles Markdown depuis un dépôt GitHub.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "league/commonmark": "^2.10",
+        "symfony/yaml": "^6.4"
+    },
+    "require-dev": {
+        "brianhenryie/strauss": "^0.32",
+        "phpunit/phpunit": "^10.5",
+        "wp-coding-standards/wpcs": "^3.4",
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MarkdownGitPublisher\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MarkdownGitPublisher\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        },
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "extra": {
+        "strauss": {
+            "target_directory": "vendor-prefixed",
+            "namespace_prefix": "MarkdownGitPublisher\\Vendor\\",
+            "classmap_prefix": "MarkdownGitPublisher_Vendor_",
+            "constant_prefix": "MDGITPUB_VENDOR_",
+            "delete_vendor_packages": false
+        }
+    },
+    "scripts": {
+        "prefix": "strauss",
+        "test": "phpunit",
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "post-install-cmd": [
+            "@prefix"
+        ],
+        "post-update-cmd": [
+            "@prefix"
+        ],
+        "build": "bash bin/build-zip.sh"
+    },
+    "scripts-descriptions": {
+        "prefix": "Copie et préfixe les dépendances dans vendor-prefixed/ (Strauss).",
+        "test": "Lance les tests unitaires (PHPUnit, sans WordPress).",
+        "lint": "Vérifie les standards de code WordPress (PHPCS + WPCS).",
+        "lint:fix": "Corrige automatiquement ce que PHPCS sait corriger.",
+        "build": "Construit le zip installable dans build/."
+    }
+}

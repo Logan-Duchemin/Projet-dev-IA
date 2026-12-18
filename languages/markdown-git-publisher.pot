@@ -1,0 +1,385 @@
+# Copyright (C) 2026 Logan Duchemin
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Markdown Git Publisher 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T10:05:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: markdown-git-publisher\n"
+
+#. Plugin Name of the plugin
+#: markdown-git-publisher.php
+#: src/WordPress/SettingsPage.php:41
+#: src/WordPress/SettingsPage.php:42
+msgid "Markdown Git Publisher"
+msgstr ""
+
+#. Description of the plugin
+#: markdown-git-publisher.php
+msgid "Publishes posts written in Markdown in a GitHub repository, and keeps them up to date on every push."
+msgstr ""
+
+#. Author of the plugin
+#: markdown-git-publisher.php
+msgid "Logan Duchemin"
+msgstr ""
+
+#: markdown-git-publisher.php:27
+msgid "Markdown Git Publisher: dependencies are missing. Run \"composer install\" in the plugin folder."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: repository, as owner/name.
+#: src/WordPress/EditScreenNotice.php:80
+#, php-format
+msgid "This post is managed by Git: it is imported from the file %1$s of the repository %2$s. Changes made here will be overwritten the next time this file changes in the repository."
+msgstr ""
+
+#. translators: %s: file path in the repository.
+#: src/WordPress/Messages.php:34
+#, php-format
+msgid "%s: the front matter is not closed (missing --- line)."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: YAML error, in English.
+#: src/WordPress/Messages.php:38
+#, php-format
+msgid "%1$s: the front matter cannot be read: %2$s"
+msgstr ""
+
+#. translators: %s: file path in the repository.
+#: src/WordPress/Messages.php:42
+#, php-format
+msgid "%s: the front matter must be a list of \"name: value\" fields."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: status found in the file.
+#: src/WordPress/Messages.php:46
+#, php-format
+msgid "%1$s: status \"%2$s\" is unknown (expected draft or publish)."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: date found in the file.
+#: src/WordPress/Messages.php:50
+#, php-format
+msgid "%1$s: date \"%2$s\" is invalid (expected YYYY-MM-DD, YYYY-MM-DD HH:MM or YYYY-MM-DD HH:MM:SS)."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: front matter field name, 3: value found.
+#: src/WordPress/Messages.php:54
+#, php-format
+msgid "%1$s: %2$s must be a text (found: %3$s)."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: front matter field name, 3: value found.
+#: src/WordPress/Messages.php:58
+#, php-format
+msgid "%1$s: %2$s must be a text or a list of texts (found: %3$s)."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: error returned by WordPress.
+#: src/WordPress/Messages.php:62
+#, php-format
+msgid "%1$s: the post could not be saved: %2$s"
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: user login.
+#: src/WordPress/Messages.php:66
+#, php-format
+msgid "%1$s: author \"%2$s\" does not exist, the default author was used."
+msgstr ""
+
+#. translators: 1: file path in the repository, 2: template file name.
+#: src/WordPress/Messages.php:70
+#, php-format
+msgid "%1$s: template \"%2$s\" is not available in the active theme, the default template was used."
+msgstr ""
+
+#. translators: 1: folder in the repository, 2: number of posts.
+#: src/WordPress/Messages.php:76
+#, php-format
+msgid "No .md file was found in the folder \"%1$s\" of the repository, although %2$d post comes from it: nothing was changed. Check the folder and the branch."
+msgid_plural "No .md file was found in the folder \"%1$s\" of the repository, although %2$d posts come from it: nothing was changed. Check the folder and the branch."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/WordPress/Messages.php:87
+msgid "GitHub rejected the token (invalid or expired)."
+msgstr ""
+
+#. translators: %s: repository, as owner/name.
+#: src/WordPress/Messages.php:91
+#, php-format
+msgid "GitHub denied access to the repository %s. Check that the token has the \"Contents: read\" permission on it."
+msgstr ""
+
+#. translators: 1: repository, as owner/name, 2: branch name.
+#: src/WordPress/Messages.php:95
+#, php-format
+msgid "Repository %1$s or branch \"%2$s\" not found, or the token has no access to this repository."
+msgstr ""
+
+#. translators: 1: repository, as owner/name, 2: branch name.
+#: src/WordPress/Messages.php:99
+#, php-format
+msgid "Repository %1$s or branch \"%2$s\" not found. A private repository requires an access token."
+msgstr ""
+
+#. translators: %s: repository, as owner/name.
+#: src/WordPress/Messages.php:103
+#, php-format
+msgid "The repository %s is empty."
+msgstr ""
+
+#: src/WordPress/Messages.php:109
+msgid "The repository has too many files to be read at once (GitHub truncated the list after 100,000 entries)."
+msgstr ""
+
+#: src/WordPress/Messages.php:112
+msgid "Unexpected response from GitHub while listing the repository files."
+msgstr ""
+
+#. translators: %s: file path in the repository.
+#: src/WordPress/Messages.php:116
+#, php-format
+msgid "%s: invalid content identifier."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/WordPress/Messages.php:120
+#, php-format
+msgid "Unexpected error from GitHub (HTTP status %d)."
+msgstr ""
+
+#. translators: %s: network error, as given by WordPress.
+#: src/WordPress/Messages.php:124
+#, php-format
+msgid "Cannot reach GitHub: %s"
+msgstr ""
+
+#. translators: %d: number of seconds.
+#: src/WordPress/Messages.php:139
+#, php-format
+msgid "GitHub API rate limit reached. Retry in %d second."
+msgid_plural "GitHub API rate limit reached. Retry in %d seconds."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: time, in the site's time format.
+#: src/WordPress/Messages.php:142
+#, php-format
+msgid "GitHub API rate limit reached. Retry after %s."
+msgstr ""
+
+#: src/WordPress/Messages.php:144
+msgid "GitHub API rate limit reached."
+msgstr ""
+
+#: src/WordPress/Messages.php:148
+msgid "An access token raises the limit from 60 to 5,000 requests per hour."
+msgstr ""
+
+#: src/WordPress/Plugin.php:112
+msgid "Settings"
+msgstr ""
+
+#: src/WordPress/Settings.php:96
+msgid "The repository must be written as owner/name, for example octocat/my-blog."
+msgstr ""
+
+#: src/WordPress/Settings.php:107
+msgid "The branch name is not valid."
+msgstr ""
+
+#: src/WordPress/Settings.php:116
+msgid "The folder name is not valid."
+msgstr ""
+
+#: src/WordPress/Settings.php:125
+msgid "The default author does not exist."
+msgstr ""
+
+#: src/WordPress/Settings.php:134
+msgid "The webhook secret must be at least 20 characters long."
+msgstr ""
+
+#: src/WordPress/Settings.php:188
+msgid "The token does not look like a GitHub token. It was not saved."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:74
+#: src/WordPress/SettingsPage.php:78
+msgid "Repository"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:75
+msgid "Publishing"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:76
+msgid "Webhook"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:79
+msgid "Branch"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:80
+msgid "Posts folder"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:81
+msgid "Access token"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:82
+msgid "Default author"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:83
+msgid "Payload URL"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:84
+msgid "Webhook secret"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:92
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:126
+msgid "Synchronization"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:128
+msgid "Reads the repository and creates, updates or trashes posts. Files whose content has not changed since the last import are skipped. The repository always wins: a change made in WordPress to an imported post is lost when its file changes."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:135
+msgid "Synchronize now"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:161
+msgid "Written as owner/name, for example octocat/my-blog. The GitHub address of the repository is accepted too."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:170
+msgid "Branch to publish. Default: main."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:180
+msgid "Folder containing the .md files, subfolders included. Leave empty to use the whole repository."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:195
+msgid "The token is defined by the MDGITPUB_GITHUB_TOKEN constant in wp-config.php."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:202
+msgid "A token is saved but can no longer be read (the keys in wp-config.php have changed). Enter it again."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:204
+msgid "A token is saved. Leave the field empty to keep it."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:206
+msgid "No token saved. Required for a private repository; it also raises the GitHub rate limit."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:218
+msgid "Use a fine-grained personal access token limited to this repository, with the \"Contents: read\" permission only."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:225
+msgid "Delete the saved token"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:248
+msgid "Author of the imported posts, unless the front matter names an existing user in its \"author\" field."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:258
+msgid "In GitHub, open the repository settings, then Webhooks > Add webhook. Use the values below, choose the content type application/json and the \"Just the push event\" option."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:269
+msgid "Copy this address into the \"Payload URL\" field of the GitHub webhook. The site must be reachable from the internet."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:282
+msgid "Copy this value into the \"Secret\" field of the GitHub webhook. A random value is suggested; it is saved with the settings."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:328
+msgid "Synchronization finished. See the report below."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:329
+msgid "A synchronization is already running. Try again in a few moments."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:330
+msgid "Enter the repository before synchronizing."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:346
+msgid "Last synchronization"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:350
+msgid "No synchronization yet."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:356
+msgid "by the GitHub webhook"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:357
+msgid "by the \"Synchronize now\" button"
+msgstr ""
+
+#. translators: 1: date and time, 2: what started the synchronization.
+#: src/WordPress/SettingsPage.php:364
+#, php-format
+msgid "On %1$s, %2$s."
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:375
+msgid "The synchronization stopped:"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:381
+msgid "Created"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:382
+msgid "Updated"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:383
+msgid "Moved to the trash"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:392
+msgid "Unchanged"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:394
+msgid "Skipped because of an error"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:399
+msgid "Errors"
+msgstr ""
+
+#: src/WordPress/SettingsPage.php:400
+msgid "Warnings"
+msgstr ""

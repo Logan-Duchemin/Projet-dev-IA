@@ -1,0 +1,8 @@
+/vendor/
+/vendor-prefixed/
+/node_modules/
+/.phpunit.cache/
+/.wp-env.override.json
+/*.zip
+.DS_Store
+/build/

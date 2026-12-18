@@ -1,0 +1,14 @@
+{
+    "core": "WordPress/WordPress#7.2",
+    "phpVersion": "8.1",
+    "testsEnvironment": false,
+    "plugins": [],
+    "mappings": {
+        "wp-content/plugins/markdown-git-publisher": "."
+    },
+    "config": {
+        "WP_DEBUG": true,
+        "WP_DEBUG_LOG": true,
+        "SCRIPT_DEBUG": true
+    }
+}

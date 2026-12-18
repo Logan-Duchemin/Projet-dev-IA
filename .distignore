@@ -1,0 +1,23 @@
+# Exclu du zip publié (bin/build-zip.sh).
+/.git
+/.gitignore
+/.distignore
+/.wp-env.json
+/.wp-env.override.json
+/.phpunit.cache
+/node_modules
+/vendor
+/build
+/bin
+/tests
+/docs
+/CLAUDE.md
+/README.md
+/Projet Dev et IA.pdf
+/composer.json
+/composer.lock
+/phpunit.xml.dist
+/phpcs.xml.dist
+/package.json
+/package-lock.json
+.DS_Store
